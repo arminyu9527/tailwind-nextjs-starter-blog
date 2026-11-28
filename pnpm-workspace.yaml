@@ -1,0 +1,11 @@
+overrides:
+  effect: 4.1.4
+  '@effect/platform-bun': 4.1.4
+  '@effect/platform-node': 4.1.4
+  '@effect/platform-node-shared': 4.1.4
+
+allowBuilds:
+  contentlayer2: true
+  esbuild: true
+  protobufjs: true
+  sharp: true
